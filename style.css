@@ -29,7 +29,12 @@ body{ background-image: url("");
   #page h3{font-weight: 200;
   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 font-size: 15px;}
-
+   .divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #0a0909;
+}
  #page p1 + p2 {font-family: nat;
 font-size: }
  
@@ -37,4 +42,9 @@ font-size: }
 #attractions p1{font-family: 'Times New Roman', Times, serif;}
 #fun p1{font-family: 'Times New Roman', Times, serif;}
 #japan p2{font-family: 'Times New Roman', Times, serif;}
-    
+    .divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #0a0909;
+}
