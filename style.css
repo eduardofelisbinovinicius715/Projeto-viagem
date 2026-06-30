@@ -6,10 +6,12 @@ height: auto;}
 :root{font:"Alice", serif ;
 line-height: 150%;}
 
-body{ background-image: url("");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;}
+body{ 
+  width:100%;
+height:auto ;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;}
 
 #page{box-sizing: border-box;
     max-width: 800px;
@@ -29,19 +31,27 @@ font-size: 15px;}
   background-color: #0a0909;
 }
 
-#page p2 {font-family: .antic-didone-regular;
-  font-family: "Antic Didone", serif;
-  font-weight: 400;
+#page p2 {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
   font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size:12px;
 }
  
  #food p1 + p2{font-family:'Times New Roman', Times, serif;}
 #attractions p1{font-family: 'Times New Roman', Times, serif;}
 #fun p1{font-family: 'Times New Roman', Times, serif;}
-#japan p2{font-family: .antic-didone-regular;
-  font-family: "Antic Didone", serif;
-  font-weight: 400;
+#japan p2{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
   font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  font-size: 12px;
 }
 
     .divider {
